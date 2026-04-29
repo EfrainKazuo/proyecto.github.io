@@ -1,0 +1,324 @@
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+body{
+    background:#f8f9fa;
+    color:#222;
+}
+
+/* HEADER */
+.header-area{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:#fff;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    z-index:1000;
+}
+
+.main-nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+}
+
+.logo img{
+    width:180px;
+}
+
+.nav{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+.nav li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+.nav li a.active,
+.nav li a:hover{
+    color:#6ec1a7;
+}
+
+/* HERO */
+#top{
+    display:flex;
+    height:100vh;
+    margin-top:80px;
+}
+
+/* LEFT */
+.left-content{
+    width:40%;
+    background:#8fcbb6;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:#fff;
+}
+
+.inner-content h4{
+    font-family:'Dancing Script', cursive;
+    font-size:48px;
+}
+
+.inner-content h6{
+    margin:15px 0;
+    letter-spacing:2px;
+}
+.slider{
+    width:60%;
+    position:relative;
+    overflow:hidden;
+}
+
+/* ocultar radios */
+.slider input{
+    display:none;
+}
+
+.slides{
+    display:flex;
+    width:300%;
+    transition:0.5s;
+}
+
+.slides img{
+    width:100%;
+    height:90vh;
+    object-fit:cover;
+}
+
+/* mover slides */
+#s1:checked ~ .slides{
+    transform:translateX(0);
+}
+#s2:checked ~ .slides{
+    transform:translateX(-100%);
+}
+#s3:checked ~ .slides{
+    transform:translateX(-200%);
+}
+
+/* botones */
+.navigation{
+    position:absolute;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    gap:15px;
+}
+
+.navigation label{
+    background:#6ec1a7;
+    color:#fff;
+    padding:10px;
+    cursor:pointer;
+    border-radius:50%;
+}
+
+/* BOTON */
+.main-white-button a{
+    background:#fff;
+    color:#6ec1a7;
+    padding:12px 25px;
+    border-radius:5px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* SLIDER */
+.slider{
+    width:60%;
+    position:relative;
+    overflow:hidden;
+}
+
+.slide{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    position:absolute;
+    opacity:0;
+    transition:0.5s;
+}
+
+.slide.active{
+    opacity:1;
+    position:relative;
+}
+
+/* FLECHAS */
+.arrow{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    background:#6ec1a7;
+    color:#fff;
+    border:none;
+    font-size:25px;
+    padding:10px;
+    cursor:pointer;
+    border-radius:50%;
+}
+
+.prev{
+    left:15px;
+}
+
+.next{
+    right:15px;
+}
+
+/* DOTS */
+.dots{
+    position:absolute;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    gap:10px;
+    list-style:none;
+}
+
+.dots li{
+    width:12px;
+    height:12px;
+    background:#ccc;
+    border-radius:50%;
+}
+
+.dots li.active{
+    background:#6ec1a7;
+}
+
+/* ABOUT */
+#about{
+    padding:80px 10%;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.section-heading h6{
+    color:#6ec1a7;
+    letter-spacing:2px;
+}
+
+.section-heading h2{
+    font-size:32px;
+}
+
+/* AREAS */
+#chefs{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.chef-item{
+    display:inline-block;
+    width:30%;
+    margin:1%;
+    background:#fff;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.chef-item img{
+    width:100%;
+}
+
+.chef-item h4{
+    padding:15px;
+}
+
+/* CONTACTO */
+#reservation{
+    padding:80px 10%;
+    display:flex;
+    gap:40px;
+}
+
+.left-text-content{
+    width:40%;
+}
+
+.contact-form{
+    width:60%;
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+}
+
+.contact-form form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:5px;
+}
+
+.contact-form button{
+    background:#6ec1a7;
+    color:#fff;
+    border:none;
+    padding:12px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    background:#222;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+
+    #top{
+        flex-direction:column;
+        height:auto;
+    }
+
+    .left-content,
+    .slider{
+        width:100%;
+        height:300px;
+    }
+
+    #reservation{
+        flex-direction:column;
+    }
+
+    .left-text-content,
+    .contact-form{
+        width:100%;
+    }
+
+    .chef-item{
+        width:90%;
+    }
+}
+```
